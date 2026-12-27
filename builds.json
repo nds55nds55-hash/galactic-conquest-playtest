@@ -1,5 +1,10 @@
 [
  {
+  "build": 12,
+  "date": "2026-12-27",
+  "changes": "Test numbers moved out of the way, bolder AI, fairer and shorter battles, race buildings and sounds"
+ },
+ {
   "build": 11,
   "date": "2026-12-27",
   "changes": "First browser version from the real Unity project, with all modes and test tools"
