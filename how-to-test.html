@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>How to test Galactic Conquest</title>
+<style>body{margin:0 auto;max-width:760px;padding:32px 20px 80px;background:#fff;color:#10192b;font:17px/1.6 system-ui,sans-serif}h1{font-size:34px;line-height:1.15}h2{margin-top:2em;font-size:22px}code,pre{background:#eef3fb;font-size:15px}code{padding:1px 5px}pre{padding:14px;overflow-x:auto}td,th{text-align:left;vertical-align:top;padding:6px 14px 6px 0;border-bottom:1px solid #d6deeb}a{color:#0b5fc4}@media(prefers-color-scheme:dark){body{background:#0a1120;color:#e4ecfb}code,pre{background:#16213a}td,th{border-color:#26344f}a{color:#7bb8ff}}</style></head><body>
+<h1>How to test Galactic Conquest</h1>
+<p><a href="./">Open the game</a>. It works in current Chrome, Edge, Firefox and Safari. The first visit loads about 35 MB. Progress is kept in your browser.</p>
+<h2>By hand</h2>
+<p>Drag from your planet to another one to send ships, or click one and then the other. The wheel zooms, dragging empty space moves the view. Choose <b>Test</b> on the main menu, or press the <code>`</code> key at any time, for the test tools: every mission, battle, boss, film and ending, story decisions, cheats, stress tests and a report to save.</p>
+<h2>By program, or from the browser console</h2>
+<p>Once a second the game writes what is on the screen to <code>window.gcState</code>, and as text into the hidden element <code>#state</code>: menu entries, planets with owner, ships and place on the screen in canvas pixels, fleets, goals, who is speaking, choices, speed and errors.</p>
+<p>Orders go in with <code>gcRun("...")</code>. Several can be joined with <code>;</code>. They can also be in the address:</p>
+<pre>./?run=story 1 5;speed 2
+gcRun("quick 42 2 1 1")      // map 42, 2 opponents, Normal, Humans
+gcRun("send 0 3 50")         // half of planet 0's ships to planet 3
+gcRun("auto; speed 10")      // let the AI play for you, quickly</pre>
+<table>
+<tr><th>Command</th><th>What it does</th></tr>
+<tr><td><code>story C M</code></td><td>Campaign 1 to 4 (Humans, Machines, Kethari, Ilyri), mission 1 to 15</td></tr>
+<tr><td><code>battle N</code>, <code>boss C</code>, <code>daily</code>, <code>survival</code>, <code>endless</code></td><td>Battle 1 to 50, the boss of a campaign, and the other modes</td></tr>
+<tr><td><code>film N</code>, <code>ending N</code></td><td>Films 1 to 4 and 11 to 18, endings 1 to 7</td></tr>
+<tr><td><code>quick SEED OPPONENTS SKILL PEOPLE</code></td><td>A match that can be repeated exactly. Skill 0 to 4, people 1 to 4</td></tr>
+<tr><td><code>send FROM TO PERCENT</code>, <code>buy 0-6</code>, <code>build PLANET 0-4</code></td><td>What a player can do: planets are numbered as in <code>gcState.planets</code></td></tr>
+<tr><td><code>next</code>, <code>choose N</code>, <code>crew 0-1</code></td><td>Next line of a talk, answer a question, ask a crew member for help</td></tr>
+<tr><td><code>credits</code>, <code>fast</code>, <code>abilities</code>, <code>auto</code>, <code>speed N</code></td><td>Switches: unlimited credits, full planets, abilities always ready, AI plays for you; speed up to 20</td></tr>
+<tr><td><code>ai off</code>, <code>ai on</code>, <code>difficulty 0-4</code>, <code>raid N</code>, <code>ships PLANET N</code>, <code>owner PLANET SIDE</code>, <code>upgrade</code>, <code>late</code></td><td>Change the match</td></tr>
+<tr><td><code>big N</code></td><td>Stress test with up to 25000 ships</td></tr>
+<tr><td><code>fact 1 NAME VALUE</code></td><td>Story decisions: nine, pip, senn, park, serrat, windfall, voice, heading, yielded (1 yes, -1 no), heard 0 to 3, ending</td></tr>
+<tr><td><code>unlock</code>, <code>reset</code>, <code>win</code>, <code>lose</code>, <code>menu</code>, <code>report</code>, <code>stats</code></td><td>Unlock all, start over, end the match, main menu, save a report (also in <code>window.gcReport</code>), show or hide the numbers</td></tr>
+</table>
+<h2>Different from the apps</h2>
+<p>Only online play with a six-letter code: browsers cannot join a game on the same Wi-Fi. No phone vibration. Controllers work once a button has been pressed. Speed depends on the browser and graphics card, so it says nothing about an iPhone or a Steam Deck.</p>
+</body></html>
