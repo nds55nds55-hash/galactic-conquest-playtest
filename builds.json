@@ -1,5 +1,10 @@
 [
  {
+  "build": 15,
+  "date": "2026-12-27",
+  "changes": "Evenly strong AI opponents, saved matches keep Press on, help for browsers without 3D"
+ },
+ {
   "build": 14,
   "date": "2026-12-27",
   "changes": "Keeps going when its window is not in front; new command: resume"
