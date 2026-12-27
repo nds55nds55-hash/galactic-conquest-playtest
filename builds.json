@@ -1,5 +1,10 @@
 [
  {
+  "build": 13,
+  "date": "2026-12-27",
+  "changes": "Smaller stations for the three races, thinner tutorial circle"
+ },
+ {
   "build": 12,
   "date": "2026-12-27",
   "changes": "Test numbers moved out of the way, bolder AI, fairer and shorter battles, race buildings and sounds"
