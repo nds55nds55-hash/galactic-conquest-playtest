@@ -27,6 +27,9 @@ gcRun("auto; speed 10")      // let the AI play for you, quickly</pre>
 <tr><td><code>resume</code></td><td>Closes the pause menu. From build 14 the browser version no longer pauses by itself when its window is not in front</td></tr>
 <tr><td><code>unlock</code>, <code>reset</code>, <code>win</code>, <code>lose</code>, <code>menu</code>, <code>report</code>, <code>stats</code></td><td>Unlock all, start over, end the match, main menu, save a report (also in <code>window.gcReport</code>), show or hide the numbers</td></tr>
 </table>
+<h2 id="no3d">Testing without 3D graphics</h2>
+<p>The game needs WebGL 2. Some remote and automatic browsers do not have it, and then the page says so and sets <code>window.gcNo3D</code>. What still works there:</p>
+<p><a href="pictures.html">Pictures of the current build</a>. The game's real rules also run without any graphics, from the project on GitHub: <code>cd Tests/Simulation &amp;&amp; ./run.sh Rules</code> (also Online, Story, Campaign, Balance and Stress). That checks missions, balance and saving, but not how the game looks or feels.</p>
 <h2>Different from the apps</h2>
 <p>Only online play with a six-letter code: browsers cannot join a game on the same Wi-Fi. No phone vibration. Controllers work once a button has been pressed. Speed depends on the browser and graphics card, so it says nothing about an iPhone or a Steam Deck.</p>
 </body></html>

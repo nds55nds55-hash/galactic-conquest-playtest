@@ -47,7 +47,13 @@ script.onload = function () {
     canvas.focus();
   }).catch(function (e) { say.textContent = "The game could not start in this browser: " + e; });
 };
-document.body.appendChild(script);
+// The game needs 3D graphics. Some remote and automatic browsers have none, so say what to do instead.
+var has3D = false; try { has3D = !!document.createElement("canvas").getContext("webgl2"); } catch (e) { }
+if (has3D) document.body.appendChild(script);
+else {
+  window.gcNo3D = true; document.getElementById("bar").style.display = "none"; say.style.maxWidth = "52ch";
+  say.innerHTML = 'This browser has no 3D graphics (WebGL 2), so the game cannot run here. Use Chrome, Edge, Firefox or Safari on a normal computer or phone, with hardware acceleration switched on. <a style="color:#7bb8ff" href="https://nds55nds55-hash.github.io/galactic-conquest-playtest/pictures.html">Pictures of this build</a> &middot; <a style="color:#7bb8ff" href="https://nds55nds55-hash.github.io/galactic-conquest-playtest/how-to-test.html#no3d">Testing without 3D</a>';
+}
 </script>
 </body>
 </html>
