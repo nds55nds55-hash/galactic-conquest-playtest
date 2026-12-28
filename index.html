@@ -27,13 +27,13 @@ html, body { margin: 0; height: 100%; background: #04070f; color: #dfe9ff; font:
 <script>
 var say = document.getElementById("say"), wait = document.getElementById("wait"), fill = document.getElementById("fill"), canvas = document.getElementById("game");
 var script = document.createElement("script");
-script.src = "build-18/Build/Web.loader.js";
+script.src = "build-18/Build/Web.loader.js?v=5cf26336";
 script.onerror = function () { say.textContent = "The game files did not load. Check your internet and reload the page."; };
 script.onload = function () {
   createUnityInstance(canvas, {
-    dataUrl: "build-18/Build/Web.data.unityweb",
-    frameworkUrl: "build-18/Build/Web.framework.js.unityweb",
-    codeUrl: "build-18/Build/Web.wasm.unityweb",
+    dataUrl: "build-18/Build/Web.data.unityweb?v=5cf26336",
+    frameworkUrl: "build-18/Build/Web.framework.js.unityweb?v=5cf26336",
+    codeUrl: "build-18/Build/Web.wasm.unityweb?v=5cf26336",
     streamingAssetsUrl: "build-18/StreamingAssets",
     companyName: "DefaultCompany",
     productName: "Galactic Conquest",
