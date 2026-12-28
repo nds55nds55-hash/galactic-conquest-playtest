@@ -6,7 +6,7 @@ How to test it, also by program: https://nds55nds55-hash.github.io/galactic-conq
 
 These are test builds with everything unlocked. All rights reserved.
 
-- Build 18, 2026-12-27: Three new ships each for the Machines, the Kethari and the Ilyri, a Ship Classes page in Research, and an unlock scene ([open](https://nds55nds55-hash.github.io/galactic-conquest-playtest/build-18/))
+- Build 18, 2026-12-28: New ships for all four civilizations, smoother dragging, graphics settings, nothing sent to Unity while playing alone ([open](https://nds55nds55-hash.github.io/galactic-conquest-playtest/build-18/))
 - Build 17, 2026-12-27: Victory when every rival is out, new planets, metal ships, launches and battles, captures of each people, last scene, clearer upgrades, new settings ([open](https://nds55nds55-hash.github.io/galactic-conquest-playtest/build-17/))
 - Build 16, 2026-12-27: Opponents that strike together, a smoother campaign, an opening that shows how to play, battle sounds, ranks, and a reason after every match ([open](https://nds55nds55-hash.github.io/galactic-conquest-playtest/build-16/))
 - Build 15, 2026-12-27: Evenly strong AI opponents, saved matches keep Press on, help for browsers without 3D

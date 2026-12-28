@@ -1,8 +1,8 @@
 [
  {
   "build": 18,
-  "date": "2026-12-27",
-  "changes": "Three new ships each for the Machines, the Kethari and the Ilyri, a Ship Classes page in Research, and an unlock scene"
+  "date": "2026-12-28",
+  "changes": "New ships for all four civilizations, smoother dragging, graphics settings, nothing sent to Unity while playing alone"
  },
  {
   "build": 17,
